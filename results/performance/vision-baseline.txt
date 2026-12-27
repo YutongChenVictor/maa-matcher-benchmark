@@ -1,0 +1,22 @@
+opencv=4.12.0 threads=12
+TASK StartUp templates=2 roi=159x152 templ=29x24 path=opencv
+  all_us=2061.858 first_us=1035.857 saved_pct=49.761 preprocessing_us=1.202 split_us=31.461
+TASK ChangeToRaidDifficulty templates=2 roi=130x110 templ=29x58 path=opencv
+  all_us=5005.767 first_us=887.766 saved_pct=82.265 preprocessing_us=19.195 split_us=18.720
+TASK StartWithSanity templates=1 roi=140x120 templ=117x81 path=opencv
+  all_us=3616.760 first_us=3628.560 saved_pct=-0.326 preprocessing_us=23.109 split_us=21.920
+TASK GameStart templates=1 roi=200x120 templ=58x58 path=opencv
+  all_us=4546.590 first_us=4545.705 saved_pct=0.019 preprocessing_us=10.426 split_us=31.250
+TASK AwardFinished templates=1 roi=880x100 templ=139x42 path=optimized
+  all_us=10776.470 first_us=10782.954 saved_pct=-0.060 preprocessing_us=15.395 split_us=114.070
+TASK PRTS1 templates=1 roi=75x65 templ=47x36 path=optimized
+  all_us=628.341 first_us=627.590 saved_pct=0.120 preprocessing_us=7.186 split_us=6.502
+TASK CreditShop-Bought templates=1 roi=210x201 templ=110x101 path=opencv
+  all_us=8474.794 first_us=8487.103 saved_pct=-0.145 preprocessing_us=25.784 split_us=54.810
+TASK Annihilation templates=1 roi=380x400 templ=295x90 path=optimized
+  all_us=48778.800 first_us=48826.392 saved_pct=-0.098 preprocessing_us=56.511 split_us=197.290
+NMS single candidates=3 retained=1 comparisons=2 actual_retained=1
+  match_us=92958.458 nms_us=666.467 nms_match_ratio=0.007
+NMS grid candidates=162 retained=54 comparisons=1971 actual_retained=54
+  match_us=92856.825 nms_us=616.688 nms_match_ratio=0.007
+sink=348131

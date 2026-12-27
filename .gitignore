@@ -1,0 +1,13 @@
+build/
+results/local/
+user-dirs/
+connection-overlay/
+*.log
+__pycache__/
+*.py[cod]
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+.DS_Store

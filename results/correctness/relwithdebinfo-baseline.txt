@@ -1,0 +1,20 @@
+CASE first rect=20,20,24,20 score=0.999999762 templ=-
+CASE middle rect=70,60,24,20 score=1.000000000 templ=-
+CASE last rect=120,30,24,20 score=0.999999762 templ=-
+CASE none null
+CASE multiple rect=20,20,24,20 score=0.999999762 templ=-
+CASE single rect=70,60,24,20 score=1.000000000 templ=-
+CASE roi rect=120,30,24,20 score=1.000000000 templ=-
+CASE masked rect=20,20,24,20 score=0.999999762 templ=-
+CASE rgb_count rect=70,60,24,20 score=1.000000000 templ=-
+CASE hsv_count rect=70,60,24,20 score=1.000000000 templ=-
+CASE hsv_pure_color rect=0,0,24,20 score=1.000000000 templ=-
+CASE multi_matcher count=3
+MULTI rect=20,20,24,20 score=0.999999762
+MULTI rect=70,60,24,20 score=1.000000000
+MULTI rect=120,30,24,20 score=0.999999762
+CASE preproc_error_count=0
+CASE real_StartUp rect=290,391,29,24 score=0.994301975 templ=SwitchTheme@ToggleSettingsMenu.png
+CASE real_ChangeToRaidDifficulty null
+CASE real_StartWithSanity null
+CASE real_GameStart null

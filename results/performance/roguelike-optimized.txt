@@ -1,0 +1,25 @@
+ENV opencv=4.12.0 threads=12
+CHECK task=Sarkaz@Roguelike@Routing templates=21 case=first correct=1 hit=Sarkaz@RoguelikeMapNode-CombatOps.png score=1.000
+PERF task=Sarkaz@Roguelike@Routing templates=21 case=first median_us=66996.103 min_us=66787.417 iterations=3
+CHECK task=Sarkaz@Roguelike@Routing templates=21 case=middle correct=1 hit=Sarkaz@Roguelike@StageTrader.png score=1.000
+PERF task=Sarkaz@Roguelike@Routing templates=21 case=middle median_us=772298.001 min_us=771992.167 iterations=3
+CHECK task=Sarkaz@Roguelike@Routing templates=21 case=last correct=1 hit=Sarkaz@Roguelike@StageConfrontation.png score=1.000
+PERF task=Sarkaz@Roguelike@Routing templates=21 case=last median_us=1419888.920 min_us=1419351.417 iterations=3
+CHECK task=Sarkaz@Roguelike@Routing templates=21 case=none correct=1 hit=- score=0.000
+PERF task=Sarkaz@Roguelike@Routing templates=21 case=none median_us=1419047.767 min_us=1418280.719 iterations=3
+CHECK task=Sami@Roguelike@CheckCollapsalParadigmsOnStage templates=8 case=first correct=1 hit=Sami@Roguelike@OnStage_1.png score=1.000
+PERF task=Sami@Roguelike@CheckCollapsalParadigmsOnStage templates=8 case=first median_us=90.265 min_us=90.179 iterations=1657
+CHECK task=Sami@Roguelike@CheckCollapsalParadigmsOnStage templates=8 case=middle correct=1 hit=Sami@Roguelike@OnStage_5.png score=1.000
+PERF task=Sami@Roguelike@CheckCollapsalParadigmsOnStage templates=8 case=middle median_us=445.430 min_us=445.134 iterations=338
+CHECK task=Sami@Roguelike@CheckCollapsalParadigmsOnStage templates=8 case=last correct=1 hit=Sami@Roguelike@OnStage_0.png score=1.000
+PERF task=Sami@Roguelike@CheckCollapsalParadigmsOnStage templates=8 case=last median_us=708.986 min_us=707.610 iterations=212
+CHECK task=Sami@Roguelike@CheckCollapsalParadigmsOnStage templates=8 case=none correct=1 hit=- score=0.000
+PERF task=Sami@Roguelike@CheckCollapsalParadigmsOnStage templates=8 case=none median_us=708.821 min_us=706.945 iterations=211
+CHECK task=Mizuki@Roguelike@LastReward-EnterPoint templates=7 case=first correct=1 hit=Mizuki@Roguelike@LastReward.png score=1.000
+PERF task=Mizuki@Roguelike@LastReward-EnterPoint templates=7 case=first median_us=10342.692 min_us=10326.120 iterations=14
+CHECK task=Mizuki@Roguelike@LastReward-EnterPoint templates=7 case=middle correct=1 hit=Mizuki@Roguelike@LastReward3.png score=1.000
+PERF task=Mizuki@Roguelike@LastReward-EnterPoint templates=7 case=middle median_us=41142.847 min_us=40777.198 iterations=3
+CHECK task=Mizuki@Roguelike@LastReward-EnterPoint templates=7 case=last correct=1 hit=Mizuki@Roguelike@LastRewardRand.png score=1.000
+PERF task=Mizuki@Roguelike@LastReward-EnterPoint templates=7 case=last median_us=71405.896 min_us=71106.166 iterations=3
+CHECK task=Mizuki@Roguelike@LastReward-EnterPoint templates=7 case=none correct=1 hit=- score=0.000
+PERF task=Mizuki@Roguelike@LastReward-EnterPoint templates=7 case=none median_us=71579.673 min_us=71129.907 iterations=3
